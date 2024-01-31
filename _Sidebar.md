@@ -1,0 +1,6 @@
+* [Home](https://github.com/rfilkov/k2docs/wiki)
+* [How to run](https://github.com/rfilkov/k2docs/wiki/How-to-run)
+* [Demo scenes](https://github.com/rfilkov/k2docs/wiki/Demo-scenes)
+* [General‐purpose components](https://github.com/rfilkov/k2docs/wiki/General%E2%80%90purpose-components)
+* [Demo‐specific components](https://github.com/rfilkov/k2docs/wiki/Demo%E2%80%90specific-components)
+* [What to redistribute](https://github.com/rfilkov/k2docs/wiki/What-to-redistribute)
